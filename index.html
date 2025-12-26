@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Showcase</title>
+    <meta name="description" content="A sliding image website showcasing vibrant cartoon characters.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/x-icon" href="assets/images/hero1.png">
+    <meta name="theme-color" content="#FF69B4">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Cartoon<span class="highlight">Zone</span></div>
+        <div class="emojis">🐼 🤖 🐯</div>
+    </header>
+
+    <main>
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="image-box">
+                    <img src="assets/images/hero1.png" alt="Neon Panda">
+                </div>
+                <div class="content-box">
+                    <h2 class="image-name">Neon Panda</h2>
+                    <p class="description">A cute, glowing panda ready to explore the neon-lit future city. Full of
+                        energy and light.</p>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="image-box">
+                    <img src="assets/images/hero2.png" alt="Cyber Bot">
+                </div>
+                <div class="content-box">
+                    <h2 class="image-name">Cyber Bot</h2>
+                    <p class="description">Sleek, intelligent, and pink-powered. This robot is designed for both style
+                        and high-tech efficiency.</p>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="image-box">
+                    <img src="assets/images/hero3.png" alt="Flying Capybara">
+                </div>
+                <div class="content-box">
+                    <h2 class="image-name">Flying Capybara</h2>
+                    <p class="description">The friendliest animal in the world, now taking to the skies with a cape and
+                        a smile!</p>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide">
+                <div class="image-box">
+                    <img src="assets/images/4.jpg" alt="Micky Mouse">
+                </div>
+                <div class="content-box">
+                    <h2 class="image-name">Micky Mouse</h2>
+                    <p class="description">the little mouse with a big heart and a smile that can brighten the whole
+                        world.</p>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <button class="nav-btn prev-btn" aria-label="Previous Slide">&#10094;</button>
+            <button class="nav-btn next-btn" aria-label="Next Slide">&#10095;</button>
+
+            <!-- Indicators -->
+            <div class="indicators">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Prabhavathy</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
